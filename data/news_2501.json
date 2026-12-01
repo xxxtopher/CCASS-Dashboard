@@ -1,11 +1,19 @@
 {
   "stock_code": "2501",
   "source": "HKEX Listed Company Information title search (www1.hkexnews.hk/search/titlesearch.xhtml)",
-  "from": "2026-10-29",
-  "to": "2026-11-28",
-  "fetched_at": "2026-11-27T23:20:54+00:00",
-  "count": 5,
+  "from": "2026-11-01",
+  "to": "2026-12-01",
+  "fetched_at": "2026-12-01T09:49:31+00:00",
+  "count": 6,
   "items": [
+    {
+      "date": "2026-12-01",
+      "time": "14:30",
+      "category": "Monthly Returns",
+      "title": "MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100877.pdf",
+      "size": "68KB"
+    },
     {
       "date": "2026-11-18",
       "time": "16:35",
