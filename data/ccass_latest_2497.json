@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-11-30",
-  "prev_date": "2026-11-27",
+  "date": "2026-12-02",
+  "prev_date": "2026-12-01",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -16,10 +16,10 @@
     {
       "participant_id": "B01955",
       "name": "FUTU SECURITIES INTERNATIONAL",
-      "holding": 25036000,
-      "pct_issued": 5.0,
-      "change": 2000,
-      "change_pct": 0.008
+      "holding": 24998000,
+      "pct_issued": 4.99,
+      "change": -22000,
+      "change_pct": -0.088
     },
     {
       "participant_id": "B01590",
@@ -40,8 +40,8 @@
     {
       "participant_id": "C00033",
       "name": "BANK OF CHINA (HONG KONG) LTD",
-      "holding": 3516000,
-      "pct_issued": 0.7,
+      "holding": 3576000,
+      "pct_issued": 0.71,
       "change": 0,
       "change_pct": 0.0
     },
@@ -88,7 +88,7 @@
     {
       "participant_id": "C00019",
       "name": "THE HONGKONG AND SHANGHAI BANKING",
-      "holding": 824000,
+      "holding": 828000,
       "pct_issued": 0.16,
       "change": 0,
       "change_pct": 0.0
@@ -96,15 +96,15 @@
     {
       "participant_id": "C00113",
       "name": "ABN AMRO CLEARING BANK N.V.",
-      "holding": 712000,
+      "holding": 720000,
       "pct_issued": 0.14,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 4000,
+      "change_pct": 0.559
     },
     {
       "participant_id": "C00042",
       "name": "CMB WING LUNG BANK LTD",
-      "holding": 578000,
+      "holding": 580000,
       "pct_issued": 0.11,
       "change": 0,
       "change_pct": 0.0
@@ -184,7 +184,7 @@
     {
       "participant_id": "B02175",
       "name": "WEBULL SECURITIES LTD",
-      "holding": 274000,
+      "holding": 294000,
       "pct_issued": 0.05,
       "change": 0,
       "change_pct": 0.0
@@ -208,7 +208,7 @@
     {
       "participant_id": "C00039",
       "name": "STANDARD CHARTERED BANK (HONG KONG) LTD",
-      "holding": 222000,
+      "holding": 218000,
       "pct_issued": 0.04,
       "change": 0,
       "change_pct": 0.0
@@ -246,16 +246,16 @@
       "change_pct": 0.0
     },
     {
-      "participant_id": "C00010",
-      "name": "CITIBANK N.A.",
-      "holding": 150000,
-      "pct_issued": 0.03,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
       "participant_id": "C00093",
       "name": "BNP PARIBAS",
+      "holding": 162000,
+      "pct_issued": 0.03,
+      "change": 12000,
+      "change_pct": 8.0
+    },
+    {
+      "participant_id": "C00010",
+      "name": "CITIBANK N.A.",
       "holding": 150000,
       "pct_issued": 0.03,
       "change": 0,
@@ -297,14 +297,6 @@
       "participant_id": "B01345",
       "name": "PHILLIP SECURITIES (HONG KONG) LTD",
       "holding": 108000,
-      "pct_issued": 0.02,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
-      "participant_id": "B01224",
-      "name": "MERRILL LYNCH FAR EAST LTD",
-      "holding": 104000,
       "pct_issued": 0.02,
       "change": 0,
       "change_pct": 0.0
@@ -396,6 +388,14 @@
       "pct_issued": 0.01,
       "change": 0,
       "change_pct": 0.0
+    },
+    {
+      "participant_id": "B01224",
+      "name": "MERRILL LYNCH FAR EAST LTD",
+      "holding": 40000,
+      "pct_issued": 0.0,
+      "change": 6000,
+      "change_pct": 17.647
     },
     {
       "participant_id": "B01275",
