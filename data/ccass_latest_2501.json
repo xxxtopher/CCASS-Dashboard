@@ -1,17 +1,17 @@
 {
   "stock_code": "2501",
-  "date": "2026-12-02",
-  "prev_date": "2026-12-01",
+  "date": "2026-12-03",
+  "prev_date": "2026-12-02",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 558838000,
   "rows": [
     {
       "participant_id": "B01955",
       "name": "FUTU SECURITIES INTERNATIONAL",
-      "holding": 26609060,
-      "pct_issued": 4.76,
-      "change": -48000,
-      "change_pct": -0.18
+      "holding": 26589060,
+      "pct_issued": 4.75,
+      "change": -20000,
+      "change_pct": -0.075
     },
     {
       "participant_id": "B02177",
@@ -26,8 +26,8 @@
       "name": "QUAM SECURITIES LTD",
       "holding": 20816000,
       "pct_issued": 3.72,
-      "change": 30000,
-      "change_pct": 0.144
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B02055",
@@ -40,10 +40,10 @@
     {
       "participant_id": "C00019",
       "name": "THE HONGKONG AND SHANGHAI BANKING",
-      "holding": 12868000,
+      "holding": 12880000,
       "pct_issued": 2.3,
-      "change": -18000,
-      "change_pct": -0.14
+      "change": 12000,
+      "change_pct": 0.093
     },
     {
       "participant_id": "B01904",
@@ -56,34 +56,34 @@
     {
       "participant_id": "C00033",
       "name": "BANK OF CHINA (HONG KONG) LTD",
-      "holding": 5024000,
-      "pct_issued": 0.89,
-      "change": 60000,
-      "change_pct": 1.209
+      "holding": 5040000,
+      "pct_issued": 0.9,
+      "change": 16000,
+      "change_pct": 0.318
     },
     {
       "participant_id": "C00010",
       "name": "CITIBANK N.A.",
-      "holding": 4529331,
-      "pct_issued": 0.81,
-      "change": -4000,
-      "change_pct": -0.088
+      "holding": 4491331,
+      "pct_issued": 0.8,
+      "change": -38000,
+      "change_pct": -0.839
     },
     {
       "participant_id": "B01590",
       "name": "INTERACTIVE BROKERS HONG KONG LTD",
       "holding": 3006000,
       "pct_issued": 0.53,
-      "change": 124000,
-      "change_pct": 4.303
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B02142",
       "name": "TIGER BROKERS (HK) GLOBAL LTD",
-      "holding": 2908000,
-      "pct_issued": 0.52,
-      "change": 0,
-      "change_pct": 0.0
+      "holding": 2898000,
+      "pct_issued": 0.51,
+      "change": -10000,
+      "change_pct": -0.344
     },
     {
       "participant_id": "B01753",
@@ -96,10 +96,10 @@
     {
       "participant_id": "C00042",
       "name": "CMB WING LUNG BANK LTD",
-      "holding": 2092000,
+      "holding": 2096000,
       "pct_issued": 0.37,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 4000,
+      "change_pct": 0.191
     },
     {
       "participant_id": "B01565",
@@ -224,10 +224,10 @@
     {
       "participant_id": "B01264",
       "name": "MIB SECURITIES (HONG KONG) LTD",
-      "holding": 1112000,
-      "pct_issued": 0.19,
-      "change": 28000,
-      "change_pct": 2.583
+      "holding": 1120000,
+      "pct_issued": 0.2,
+      "change": 8000,
+      "change_pct": 0.719
     },
     {
       "participant_id": "B01885",
@@ -248,10 +248,10 @@
     {
       "participant_id": "B02210",
       "name": "ARK GROUP HOLDINGS (HONG KONG) LTD",
-      "holding": 804000,
+      "holding": 824000,
       "pct_issued": 0.14,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 20000,
+      "change_pct": 2.488
     },
     {
       "participant_id": "B01816",
@@ -266,24 +266,16 @@
       "name": "FULBRIGHT SECURITIES LTD",
       "holding": 726000,
       "pct_issued": 0.12,
-      "change": -2000,
-      "change_pct": -0.275
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01610",
       "name": "KGI ASIA LTD",
-      "holding": 682000,
+      "holding": 676000,
       "pct_issued": 0.12,
-      "change": 38000,
-      "change_pct": 5.901
-    },
-    {
-      "participant_id": "C00093",
-      "name": "BNP PARIBAS",
-      "holding": 658909,
-      "pct_issued": 0.11,
-      "change": -178000,
-      "change_pct": -21.269
+      "change": -6000,
+      "change_pct": -0.88
     },
     {
       "participant_id": "B01228",
@@ -296,10 +288,18 @@
     {
       "participant_id": "B02159",
       "name": "USMART SECURITIES LTD",
-      "holding": 618000,
+      "holding": 652000,
       "pct_issued": 0.11,
-      "change": 12000,
-      "change_pct": 1.98
+      "change": 34000,
+      "change_pct": 5.502
+    },
+    {
+      "participant_id": "C00093",
+      "name": "BNP PARIBAS",
+      "holding": 614909,
+      "pct_issued": 0.11,
+      "change": -44000,
+      "change_pct": -6.678
     },
     {
       "participant_id": "B01347",
@@ -336,26 +336,26 @@
     {
       "participant_id": "B01345",
       "name": "PHILLIP SECURITIES (HONG KONG) LTD",
-      "holding": 524000,
+      "holding": 532000,
       "pct_issued": 0.09,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 8000,
+      "change_pct": 1.527
     },
     {
       "participant_id": "B01181",
       "name": "FOSUN INTERNATIONAL SECURITIES LTD",
-      "holding": 472000,
-      "pct_issued": 0.08,
-      "change": 24000,
-      "change_pct": 5.357
+      "holding": 504000,
+      "pct_issued": 0.09,
+      "change": 32000,
+      "change_pct": 6.78
     },
     {
       "participant_id": "B01274",
       "name": "MORGAN STANLEY HONG KONG SECURITIES LTD",
-      "holding": 458000,
+      "holding": 462000,
       "pct_issued": 0.08,
-      "change": 2000,
-      "change_pct": 0.439
+      "change": 4000,
+      "change_pct": 0.873
     },
     {
       "participant_id": "B02213",
@@ -424,10 +424,10 @@
     {
       "participant_id": "B01224",
       "name": "MERRILL LYNCH FAR EAST LTD",
-      "holding": 243760,
+      "holding": 227760,
       "pct_issued": 0.04,
-      "change": -10000,
-      "change_pct": -3.941
+      "change": -16000,
+      "change_pct": -6.564
     },
     {
       "participant_id": "B02019",
@@ -518,14 +518,6 @@
       "change_pct": 0.0
     },
     {
-      "participant_id": "C00113",
-      "name": "ABN AMRO CLEARING BANK N.V.",
-      "holding": 90000,
-      "pct_issued": 0.01,
-      "change": -58000,
-      "change_pct": -39.189
-    },
-    {
       "participant_id": "B01900",
       "name": "ORIENT SECURITIES (HONG KONG) LTD",
       "holding": 88000,
@@ -542,17 +534,25 @@
       "change_pct": 0.0
     },
     {
+      "participant_id": "B01853",
+      "name": "CMBC SECURITIES CO LTD",
+      "holding": 72000,
+      "pct_issued": 0.01,
+      "change": 8000,
+      "change_pct": 12.5
+    },
+    {
+      "participant_id": "C00113",
+      "name": "ABN AMRO CLEARING BANK N.V.",
+      "holding": 68000,
+      "pct_issued": 0.01,
+      "change": -22000,
+      "change_pct": -24.444
+    },
+    {
       "participant_id": "B01183",
       "name": "CHONG HING SECURITIES LTD",
       "holding": 68000,
-      "pct_issued": 0.01,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
-      "participant_id": "B01853",
-      "name": "CMBC SECURITIES CO LTD",
-      "holding": 64000,
       "pct_issued": 0.01,
       "change": 0,
       "change_pct": 0.0
@@ -692,6 +692,14 @@
       "pct_issued": 0.0,
       "change": 0,
       "change_pct": 0.0
+    },
+    {
+      "participant_id": "B01161",
+      "name": "UBS SECURITIES HONG KONG LTD",
+      "holding": 10000,
+      "pct_issued": 0.0,
+      "change": null,
+      "change_pct": null
     },
     {
       "participant_id": "C00058",

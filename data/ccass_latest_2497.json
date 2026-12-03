@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-02",
-  "prev_date": "2026-12-01",
+  "date": "2026-12-03",
+  "prev_date": "2026-12-02",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -18,8 +18,8 @@
       "name": "FUTU SECURITIES INTERNATIONAL",
       "holding": 24998000,
       "pct_issued": 4.99,
-      "change": -22000,
-      "change_pct": -0.088
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01590",
@@ -56,10 +56,10 @@
     {
       "participant_id": "B01284",
       "name": "HANG SENG SECURITIES LTD",
-      "holding": 1596000,
+      "holding": 1594000,
       "pct_issued": 0.31,
-      "change": 0,
-      "change_pct": 0.0
+      "change": -2000,
+      "change_pct": -0.125
     },
     {
       "participant_id": "B01668",
@@ -88,18 +88,18 @@
     {
       "participant_id": "C00019",
       "name": "THE HONGKONG AND SHANGHAI BANKING",
-      "holding": 828000,
+      "holding": 830000,
       "pct_issued": 0.16,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 2000,
+      "change_pct": 0.242
     },
     {
       "participant_id": "C00113",
       "name": "ABN AMRO CLEARING BANK N.V.",
       "holding": 720000,
       "pct_issued": 0.14,
-      "change": 4000,
-      "change_pct": 0.559
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00042",
@@ -250,8 +250,8 @@
       "name": "BNP PARIBAS",
       "holding": 162000,
       "pct_issued": 0.03,
-      "change": 12000,
-      "change_pct": 8.0
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00010",
@@ -394,8 +394,8 @@
       "name": "MERRILL LYNCH FAR EAST LTD",
       "holding": 40000,
       "pct_issued": 0.0,
-      "change": 6000,
-      "change_pct": 17.647
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01275",

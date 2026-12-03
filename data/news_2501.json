@@ -1,11 +1,27 @@
 {
   "stock_code": "2501",
   "source": "HKEX Listed Company Information title search (www1.hkexnews.hk/search/titlesearch.xhtml)",
-  "from": "2026-11-03",
-  "to": "2026-12-03",
-  "fetched_at": "2026-12-02T16:41:11+00:00",
-  "count": 5,
+  "from": "2026-11-04",
+  "to": "2026-12-04",
+  "fetched_at": "2026-12-03T20:58:17+00:00",
+  "count": 7,
   "items": [
+    {
+      "date": "2026-12-03",
+      "time": "18:44",
+      "category": "Announcements and Notices - [Other - Business Update]",
+      "title": "VOLUNTARY ANNOUNCEMENT FORMATION OF A JOINT VENTURE COMPANY FOR THE ESTABLISHMENT OF AN INTERNATIONAL CROSS-BORDER COMPUTING POWER BUSINESS SEGMENT AND PROPOSED PROVISION OF A SHAREHOLDER LOAN",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301973.pdf",
+      "size": "132KB"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "17:16",
+      "category": "Announcements and Notices - [Results of EGM&#x2f;SGM]",
+      "title": "POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON 3 DECEMBER 2026",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301329.pdf",
+      "size": "127KB"
+    },
     {
       "date": "2026-12-01",
       "time": "14:30",
