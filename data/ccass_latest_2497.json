@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -58,8 +58,8 @@
       "name": "HANG SENG SECURITIES LTD",
       "holding": 1594000,
       "pct_issued": 0.31,
-      "change": -2000,
-      "change_pct": -0.125
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01668",
@@ -90,8 +90,8 @@
       "name": "THE HONGKONG AND SHANGHAI BANKING",
       "holding": 830000,
       "pct_issued": 0.16,
-      "change": 2000,
-      "change_pct": 0.242
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00113",
