@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-07",
-  "prev_date": "2026-12-04",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -16,10 +16,10 @@
     {
       "participant_id": "B01955",
       "name": "FUTU SECURITIES INTERNATIONAL",
-      "holding": 25014000,
+      "holding": 25016000,
       "pct_issued": 5.0,
-      "change": 16000,
-      "change_pct": 0.064
+      "change": 2000,
+      "change_pct": 0.008
     },
     {
       "participant_id": "B01590",
@@ -34,8 +34,8 @@
       "name": "CMBC SECURITIES CO LTD",
       "holding": 11390028,
       "pct_issued": 2.27,
-      "change": -20000,
-      "change_pct": -0.175
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00033",
@@ -50,8 +50,8 @@
       "name": "VALUABLE CAPITAL LTD",
       "holding": 2476000,
       "pct_issued": 0.49,
-      "change": 20000,
-      "change_pct": 0.814
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01284",
@@ -70,6 +70,14 @@
       "change_pct": 0.0
     },
     {
+      "participant_id": "B02142",
+      "name": "TIGER BROKERS (HK) GLOBAL LTD",
+      "holding": 1006000,
+      "pct_issued": 0.2,
+      "change": 4000,
+      "change_pct": 0.399
+    },
+    {
       "participant_id": "B01938",
       "name": "CHINA INDUSTRIAL SECURITIES",
       "holding": 1004000,
@@ -78,20 +86,12 @@
       "change_pct": 0.0
     },
     {
-      "participant_id": "B02142",
-      "name": "TIGER BROKERS (HK) GLOBAL LTD",
-      "holding": 1002000,
-      "pct_issued": 0.2,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
       "participant_id": "C00019",
       "name": "THE HONGKONG AND SHANGHAI BANKING",
-      "holding": 830000,
+      "holding": 828000,
       "pct_issued": 0.16,
-      "change": 0,
-      "change_pct": 0.0
+      "change": -2000,
+      "change_pct": -0.241
     },
     {
       "participant_id": "C00113",
@@ -392,10 +392,10 @@
     {
       "participant_id": "B01224",
       "name": "MERRILL LYNCH FAR EAST LTD",
-      "holding": 24000,
+      "holding": 20000,
       "pct_issued": 0.0,
-      "change": -16000,
-      "change_pct": -40.0
+      "change": -4000,
+      "change_pct": -16.667
     },
     {
       "participant_id": "B01275",
