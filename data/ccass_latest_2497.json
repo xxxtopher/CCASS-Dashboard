@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-10",
-  "prev_date": "2026-12-09",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -16,26 +16,26 @@
     {
       "participant_id": "B01955",
       "name": "FUTU SECURITIES INTERNATIONAL",
-      "holding": 25218000,
-      "pct_issued": 5.04,
-      "change": 106000,
-      "change_pct": 0.422
+      "holding": 25254000,
+      "pct_issued": 5.05,
+      "change": 36000,
+      "change_pct": 0.143
     },
     {
       "participant_id": "B01590",
       "name": "INTERACTIVE BROKERS HONG KONG LTD",
-      "holding": 17214000,
+      "holding": 17234000,
       "pct_issued": 3.44,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 20000,
+      "change_pct": 0.116
     },
     {
       "participant_id": "B01853",
       "name": "CMBC SECURITIES CO LTD",
-      "holding": 11194028,
+      "holding": 11176028,
       "pct_issued": 2.23,
-      "change": -96000,
-      "change_pct": -0.85
+      "change": -18000,
+      "change_pct": -0.161
     },
     {
       "participant_id": "C00033",
@@ -48,10 +48,10 @@
     {
       "participant_id": "B01904",
       "name": "VALUABLE CAPITAL LTD",
-      "holding": 2476000,
-      "pct_issued": 0.49,
-      "change": 0,
-      "change_pct": 0.0
+      "holding": 2438000,
+      "pct_issued": 0.48,
+      "change": -38000,
+      "change_pct": -1.535
     },
     {
       "participant_id": "B01284",
@@ -82,8 +82,8 @@
       "name": "TIGER BROKERS (HK) GLOBAL LTD",
       "holding": 1002000,
       "pct_issued": 0.2,
-      "change": -4000,
-      "change_pct": -0.398
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00019",
@@ -98,8 +98,8 @@
       "name": "ABN AMRO CLEARING BANK N.V.",
       "holding": 712000,
       "pct_issued": 0.14,
-      "change": -8000,
-      "change_pct": -1.111
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00042",
@@ -330,8 +330,8 @@
       "name": "MORGAN STANLEY HONG KONG SECURITIES LTD",
       "holding": 84000,
       "pct_issued": 0.01,
-      "change": 2000,
-      "change_pct": 2.439
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00003",
