@@ -1,10 +1,10 @@
 {
   "stock_code": "2501",
   "source": "HKEX Listed Company Information title search (www1.hkexnews.hk/search/titlesearch.xhtml)",
-  "from": "2026-11-12",
-  "to": "2026-12-12",
-  "fetched_at": "2026-12-12T01:19:50+00:00",
-  "count": 7,
+  "from": "2026-11-15",
+  "to": "2026-12-15",
+  "fetched_at": "2026-12-15T05:27:25+00:00",
+  "count": 6,
   "items": [
     {
       "date": "2026-12-03",
@@ -53,14 +53,6 @@
       "title": "PROPOSED CHANGE OF AUDITOR AND NOTICE OF EXTRAORDINARY GENERAL MEETING",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800444.pdf",
       "size": "193KB"
-    },
-    {
-      "date": "2026-11-13",
-      "time": "21:30",
-      "category": "Announcements and Notices - [Change in Auditors subject to Shareholders&#x27; Approval &#x2f; Closure of Books or Change of Book... More",
-      "title": "(1) PROPOSED CHANGE OF AUDITOR&#x3b; AND (2) BOOK CLOSURE PERIOD FOR THE EXTRAORDINARY GENERAL MEETING",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1113/2026111301356.pdf",
-      "size": "133KB"
     }
   ]
 }
