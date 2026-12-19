@@ -343,6 +343,11 @@ function buildRangeRows(h, fromIdx, toIdx){
 // Build the daily-change table for any date in the loaded history, from the
 // per-participant holdings series (null = no holding that day). A picked date
 // that isn't a trading day clamps to the nearest earlier date in the file.
+// Holders who exited on the day (held the previous day, absent today) are
+// kept with holding 0 and change = -previous holding, so a full disposal
+// shows in the table instead of vanishing. (Fixed 2026-12-18: the old code
+// dropped every zero-holding row, so e.g. ABN Amro's 778,000-share exit
+// from 2497 on 2026-12-18 never appeared. Same fix as buildRangeRows.)
 function renderTableForDate(picked){
   if(!ccassHistory) return;
   rangeMode = false;
@@ -352,13 +357,14 @@ function renderTableForDate(picked){
     || ccassHistory.issued_shares;
   const rows = ccassHistory.participants.map(p => {
     const holding = p.holdings[idx] ?? 0;
-    if(!holding) return null;
     const prev = idx > 0 ? (p.holdings[idx-1] ?? 0) : null;
+    if(!holding && !prev) return null; // absent both days: no row
     const change = prev == null ? 0 : holding - prev;
     return {participant_id: p.participant_id, name: p.name, holding,
       pct_issued: issued ? holding / issued * 100 : null,
       change, change_pct: (prev == null || !prev) ? null : Math.round(change / prev * 100000) / 1000,
-      isNew: !prev}; // first appearance: full holding counts as the gain, shown as "new"
+      isNew: !prev && holding > 0, // first appearance: full holding counts as the gain, shown as "new"
+      exited: !holding && prev > 0};
   }).filter(Boolean);
   renderTable({date: dates[idx], prev_date: idx > 0 ? dates[idx-1] : null,
     source: ccassHistory.source, rows, note,
