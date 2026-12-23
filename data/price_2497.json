@@ -2,7 +2,7 @@
   "symbol": "2497.HK",
   "name": "Fujing Holdings Co., Limited",
   "currency": "HKD",
-  "fetched_at_utc": "2026-12-22T02:37:13.079487+00:00",
+  "fetched_at_utc": "2026-12-23T01:11:17.928132+00:00",
   "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)",
   "candles": [
     {
@@ -1972,6 +1972,14 @@
       "low": 0.47999998927116394,
       "close": 0.4950000047683716,
       "volume": 428000
+    },
+    {
+      "date": "2026-12-22",
+      "open": 0.4950000047683716,
+      "high": 0.5099999904632568,
+      "low": 0.48500001430511475,
+      "close": 0.5099999904632568,
+      "volume": 570000
     }
   ]
 }

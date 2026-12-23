@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-21",
-  "prev_date": "2026-12-18",
+  "date": "2026-12-22",
+  "prev_date": "2026-12-21",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -16,18 +16,18 @@
     {
       "participant_id": "B01955",
       "name": "FUTU SECURITIES INTERNATIONAL",
-      "holding": 26192000,
+      "holding": 26168000,
       "pct_issued": 5.23,
-      "change": 26000,
-      "change_pct": 0.099
+      "change": -24000,
+      "change_pct": -0.092
     },
     {
       "participant_id": "B01590",
       "name": "INTERACTIVE BROKERS HONG KONG LTD",
-      "holding": 15532000,
+      "holding": 15540000,
       "pct_issued": 3.1,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 8000,
+      "change_pct": 0.052
     },
     {
       "participant_id": "B01853",
@@ -88,10 +88,10 @@
     {
       "participant_id": "B01224",
       "name": "MERRILL LYNCH FAR EAST LTD",
-      "holding": 916000,
+      "holding": 902000,
       "pct_issued": 0.18,
-      "change": -10000,
-      "change_pct": -1.08
+      "change": -14000,
+      "change_pct": -1.528
     },
     {
       "participant_id": "C00019",
@@ -144,10 +144,10 @@
     {
       "participant_id": "B01584",
       "name": "CHIEF SECURITIES LTD",
-      "holding": 374000,
+      "holding": 360000,
       "pct_issued": 0.07,
-      "change": -16000,
-      "change_pct": -4.103
+      "change": -14000,
+      "change_pct": -3.743
     },
     {
       "participant_id": "B01696",
@@ -160,10 +160,10 @@
     {
       "participant_id": "B02175",
       "name": "WEBULL SECURITIES LTD",
-      "holding": 344000,
+      "holding": 348000,
       "pct_issued": 0.06,
-      "change": 0,
-      "change_pct": 0.0
+      "change": 4000,
+      "change_pct": 1.163
     },
     {
       "participant_id": "B01565",
@@ -180,6 +180,14 @@
       "pct_issued": 0.06,
       "change": 0,
       "change_pct": 0.0
+    },
+    {
+      "participant_id": "C00015",
+      "name": "DBS BANK (HONG KONG) LTD",
+      "holding": 310000,
+      "pct_issued": 0.06,
+      "change": 60000,
+      "change_pct": 24.0
     },
     {
       "participant_id": "B01901",
@@ -201,14 +209,6 @@
       "participant_id": "B01695",
       "name": "DAH SING SECURITIES LTD",
       "holding": 262000,
-      "pct_issued": 0.05,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
-      "participant_id": "C00015",
-      "name": "DBS BANK (HONG KONG) LTD",
-      "holding": 250000,
       "pct_issued": 0.05,
       "change": 0,
       "change_pct": 0.0
@@ -270,14 +270,6 @@
       "change_pct": 0.0
     },
     {
-      "participant_id": "B01673",
-      "name": "FULBRIGHT SECURITIES LTD",
-      "holding": 148000,
-      "pct_issued": 0.02,
-      "change": 0,
-      "change_pct": 0.0
-    },
-    {
       "participant_id": "B01423",
       "name": "PRUDENTIAL BROKERAGE LTD",
       "holding": 147990,
@@ -300,6 +292,14 @@
       "pct_issued": 0.02,
       "change": 0,
       "change_pct": 0.0
+    },
+    {
+      "participant_id": "B01673",
+      "name": "FULBRIGHT SECURITIES LTD",
+      "holding": 128000,
+      "pct_issued": 0.02,
+      "change": -20000,
+      "change_pct": -13.514
     },
     {
       "participant_id": "B01345",
