@@ -1,9 +1,9 @@
 {
   "stock_code": "2501",
   "source": "HKEX Listed Company Information title search (www1.hkexnews.hk/search/titlesearch.xhtml)",
-  "from": "2026-11-23",
-  "to": "2026-12-23",
-  "fetched_at": "2026-12-23T01:11:17+00:00",
+  "from": "2026-11-24",
+  "to": "2026-12-24",
+  "fetched_at": "2026-12-23T22:54:06+00:00",
   "count": 3,
   "items": [
     {
