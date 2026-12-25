@@ -2,17 +2,9 @@
   "symbol": "2501.HK",
   "name": "Maiyue Technology Limited",
   "currency": "HKD",
-  "fetched_at_utc": "2026-12-23T22:53:38.224810+00:00",
+  "fetched_at_utc": "2026-12-25T01:11:23.115284+00:00",
   "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)",
   "candles": [
-    {
-      "date": "2025-12-23",
-      "open": 0.9800000190734863,
-      "high": 0.9800000190734863,
-      "low": 0.9800000190734863,
-      "close": 0.9800000190734863,
-      "volume": 6000
-    },
     {
       "date": "2025-12-24",
       "open": 0.9800000190734863,
@@ -1980,6 +1972,14 @@
       "low": 1.4550000429153442,
       "close": 1.565000057220459,
       "volume": 98000
+    },
+    {
+      "date": "2026-12-24",
+      "open": 1.4800000190734863,
+      "high": 1.4800000190734863,
+      "low": 1.4800000190734863,
+      "close": 1.4800000190734863,
+      "volume": 0
     }
   ]
 }

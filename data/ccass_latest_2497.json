@@ -1,7 +1,7 @@
 {
   "stock_code": "2497",
-  "date": "2026-12-23",
-  "prev_date": "2026-12-22",
+  "date": "2026-12-24",
+  "prev_date": "2026-12-23",
   "source": "HKEX CCASS Shareholding Search (www3.hkexnews.hk/sdw/search/searchsdw.aspx)",
   "issued_shares": 500000000,
   "rows": [
@@ -18,24 +18,24 @@
       "name": "FUTU SECURITIES INTERNATIONAL",
       "holding": 26106000,
       "pct_issued": 5.22,
-      "change": -62000,
-      "change_pct": -0.237
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01590",
       "name": "INTERACTIVE BROKERS HONG KONG LTD",
       "holding": 15924000,
       "pct_issued": 3.18,
-      "change": 384000,
-      "change_pct": 2.471
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01853",
       "name": "CMBC SECURITIES CO LTD",
       "holding": 10896028,
       "pct_issued": 2.17,
-      "change": -180000,
-      "change_pct": -1.625
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00033",
@@ -90,24 +90,24 @@
       "name": "THE HONGKONG AND SHANGHAI BANKING",
       "holding": 828000,
       "pct_issued": 0.16,
-      "change": -6000,
-      "change_pct": -0.719
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01224",
       "name": "MERRILL LYNCH FAR EAST LTD",
       "holding": 776000,
       "pct_issued": 0.15,
-      "change": -126000,
-      "change_pct": -13.969
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00042",
       "name": "CMB WING LUNG BANK LTD",
       "holding": 580000,
       "pct_issued": 0.11,
-      "change": -4000,
-      "change_pct": -0.685
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B02159",
@@ -122,8 +122,8 @@
       "name": "MONEYMORE SECURITIES LTD",
       "holding": 502000,
       "pct_issued": 0.1,
-      "change": 322000,
-      "change_pct": 178.889
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00036",
@@ -178,8 +178,8 @@
       "name": "BNP PARIBAS",
       "holding": 324000,
       "pct_issued": 0.06,
-      "change": -2000,
-      "change_pct": -0.613
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "C00015",
@@ -282,8 +282,8 @@
       "name": "CHINA MERCHANTS BANK CO LTD",
       "holding": 136000,
       "pct_issued": 0.02,
-      "change": -322000,
-      "change_pct": -70.306
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01289",
@@ -354,8 +354,8 @@
       "name": "HUATAI FINANCIAL HOLDINGS (HONG KONG)",
       "holding": 68000,
       "pct_issued": 0.01,
-      "change": -4000,
-      "change_pct": -5.556
+      "change": 0,
+      "change_pct": 0.0
     },
     {
       "participant_id": "B01967",
